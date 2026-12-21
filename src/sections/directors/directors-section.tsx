@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
-import { ArrowUpRight } from '../../assets/Icons';
-import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './DirectorsSection.css';
+import { ArrowUpRight } from '../../assets/icons';
+import { useScrollReveal } from '../../hooks/use-scroll-reveal';
+import './directors-section.css';
 
 export const DirectorsSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);

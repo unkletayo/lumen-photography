@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight } from '../assets/Icons';
-import './Subpages.css';
+import { ArrowUpRight } from '../assets/icons';
+import './subpages.css';
 
 const EDITION_TIERS = [
   {

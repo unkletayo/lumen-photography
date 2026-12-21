@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { NAV_ITEMS, SOCIAL_LINKS } from '../../data/siteData';
-import { BrandLogo, PartnerBadge } from '../../assets/Icons';
-import './Footer.css';
+import { NAV_ITEMS, SOCIAL_LINKS } from '../../data/site-data';
+import { BrandLogo, PartnerBadge } from '../../assets/icons';
+import './footer.css';
 
 export const Footer: React.FC = () => {
   return (

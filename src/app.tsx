@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import { Navbar } from './components/layout/Navbar';
-import { Footer } from './components/layout/Footer';
-import { PageTransition } from './components/layout/PageTransition';
-import { HomePage } from './pages/HomePage';
-import { ManifestoPage } from './pages/ManifestoPage';
-import { DirectorsPage } from './pages/DirectorsPage';
-import { ExhibitionsPage } from './pages/ExhibitionsPage';
-import { WorkshopsPage } from './pages/WorkshopsPage';
-import { CollectivePage } from './pages/CollectivePage';
+import { Navbar } from './components/layout/navbar';
+import { Footer } from './components/layout/footer';
+import { PageTransition } from './components/layout/page-transition';
+import { HomePage } from './pages/home-page';
+import { ManifestoPage } from './pages/manifesto-page';
+import { DirectorsPage } from './pages/directors-page';
+import { ExhibitionsPage } from './pages/exhibitions-page';
+import { WorkshopsPage } from './pages/workshops-page';
+import { CollectivePage } from './pages/collective-page';
 
 export const App: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);

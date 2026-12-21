@@ -1,8 +1,8 @@
 import React, { useRef, useState } from 'react';
-import { EVENTS, VENUES, VenueLocation } from '../../data/siteData';
-import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
-import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './ExhibitionsSection.css';
+import { EVENTS, VENUES, VenueLocation } from '../../data/site-data';
+import { ArrowUpRight, ScribbleOval } from '../../assets/icons';
+import { useScrollReveal } from '../../hooks/use-scroll-reveal';
+import './exhibitions-section.css';
 
 export const ExhibitionsSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);

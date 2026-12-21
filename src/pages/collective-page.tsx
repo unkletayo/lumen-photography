@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight } from '../assets/Icons';
-import { COMMUNITY_ITEMS } from '../data/siteData';
-import './Subpages.css';
+import { ArrowUpRight } from '../assets/icons';
+import { COMMUNITY_ITEMS } from '../data/site-data';
+import './subpages.css';
 
 const COLLECTIVE_IMAGES = [
   '/images/community-accent.jpg',

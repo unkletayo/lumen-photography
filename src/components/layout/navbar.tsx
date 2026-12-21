@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { NAV_ITEMS, SOCIAL_LINKS } from '../../data/siteData';
-import { BrandLogo } from '../../assets/Icons';
-import './Navbar.css';
+import { NAV_ITEMS, SOCIAL_LINKS } from '../../data/site-data';
+import { BrandLogo } from '../../assets/icons';
+import './navbar.css';
 
 interface NavbarProps {
   scrolled: boolean;

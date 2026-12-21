@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { EVENTS } from '../data/siteData';
-import { ArrowUpRight, ScribbleOval } from '../assets/Icons';
-import './Subpages.css';
+import { EVENTS } from '../data/site-data';
+import { ArrowUpRight, ScribbleOval } from '../assets/icons';
+import './subpages.css';
 
 interface CalendarEvent {
   day: number;

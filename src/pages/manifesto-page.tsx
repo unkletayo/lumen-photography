@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, ScribbleOval } from '../assets/Icons';
-import { BentoGrid } from '../sections/BentoGrid/BentoGrid';
-import './Subpages.css';
+import { ArrowUpRight, ScribbleOval } from '../assets/icons';
+import { BentoGrid } from '../sections/bento-grid/bento-grid';
+import './subpages.css';
 
 const MANIFESTO_FAQS = [
   {

@@ -1,7 +1,7 @@
 import React, { useRef } from 'react';
-import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
-import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './KeynoteSection.css';
+import { ArrowUpRight, ScribbleOval } from '../../assets/icons';
+import { useScrollReveal } from '../../hooks/use-scroll-reveal';
+import './keynote-section.css';
 
 export const KeynoteSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);

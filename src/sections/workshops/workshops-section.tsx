@@ -1,8 +1,8 @@
 import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
-import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './WorkshopsSection.css';
+import { ArrowUpRight, ScribbleOval } from '../../assets/icons';
+import { useScrollReveal } from '../../hooks/use-scroll-reveal';
+import './workshops-section.css';
 
 export const WorkshopsSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);

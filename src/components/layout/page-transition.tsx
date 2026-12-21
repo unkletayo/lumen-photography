@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import gsap from 'gsap';
-import './PageTransition.css';
+import './page-transition.css';
 
 interface PageTransitionProps {
   children: (displayLocation: ReturnType<typeof useLocation>) => React.ReactNode;

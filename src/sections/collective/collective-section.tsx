@@ -1,9 +1,9 @@
 import React, { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { COMMUNITY_ITEMS } from '../../data/siteData';
-import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
-import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './CollectiveSection.css';
+import { COMMUNITY_ITEMS } from '../../data/site-data';
+import { ArrowUpRight, ScribbleOval } from '../../assets/icons';
+import { useScrollReveal } from '../../hooks/use-scroll-reveal';
+import './collective-section.css';
 
 export const CollectiveSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
