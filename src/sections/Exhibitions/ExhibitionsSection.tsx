@@ -2,9 +2,9 @@ import React, { useRef, useState } from 'react';
 import { EVENTS, VENUES, VenueLocation } from '../../data/siteData';
 import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './EventsSection.css';
+import './ExhibitionsSection.css';
 
-export const EventsSection: React.FC = () => {
+export const ExhibitionsSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const scribbleDrawn = useScrollReveal(sectionRef, '.events_row');
@@ -19,7 +19,7 @@ export const EventsSection: React.FC = () => {
       : VENUES.filter((v) => v.region === selectedRegion);
 
   return (
-    <section id="events" ref={sectionRef} className="events_wrap">
+    <section id="exhibitions" ref={sectionRef} className="events_wrap">
       <div className="container">
         <div className="events_header">
           <span className="eyebrow eyebrow--dark">EXHIBITIONS</span>
