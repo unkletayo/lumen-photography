@@ -248,6 +248,7 @@
 
 .faq-list {
   border-top: 1px solid var(--color-border-dark);
+  min-height: 460px;
 }
 
 .faq-item {
@@ -486,6 +487,10 @@
 }
 
 @media (max-width: 991px) {
+  .faq-list {
+    min-height: 0;
+  }
+
   .manifesto-hero_strip {
     grid-template-columns: repeat(2, 1fr);
   }
