@@ -2,13 +2,13 @@ import React, { useEffect, useState } from 'react';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { Hero } from './sections/Hero/Hero';
-import { BeliefSection } from './sections/Belief/BeliefSection';
+import { ManifestoSection } from './sections/Manifesto/ManifestoSection';
 import { BentoGrid } from './sections/BentoGrid/BentoGrid';
-import { SermonSection } from './sections/Sermon/SermonSection';
-import { PastorsSection } from './sections/Leadership/PastorsSection';
-import { EventsSection } from './sections/Events/EventsSection';
-import { CommunitySection } from './sections/Community/CommunitySection';
-import { DiscipleshipSection } from './sections/Formation/DiscipleshipSection';
+import { KeynoteSection } from './sections/Keynote/KeynoteSection';
+import { DirectorsSection } from './sections/Directors/DirectorsSection';
+import { ExhibitionsSection } from './sections/Exhibitions/ExhibitionsSection';
+import { CollectiveSection } from './sections/Collective/CollectiveSection';
+import { WorkshopsSection } from './sections/Workshops/WorkshopsSection';
 
 export const App: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -27,13 +27,13 @@ export const App: React.FC = () => {
       <Navbar scrolled={scrolled} />
       <main>
         <Hero />
-        <BeliefSection />
+        <ManifestoSection />
         <BentoGrid />
-        <SermonSection />
-        <PastorsSection />
-        <EventsSection />
-        <CommunitySection />
-        <DiscipleshipSection />
+        <KeynoteSection />
+        <DirectorsSection />
+        <ExhibitionsSection />
+        <CollectiveSection />
+        <WorkshopsSection />
       </main>
       <Footer />
     </div>
