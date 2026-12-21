@@ -14,7 +14,7 @@ export const PastorsSection: React.FC = () => {
         <h2 className="heading-display home-ld-pastor_heading pastors-reveal">
           MEET OUR
           <br />
-          FOUNDING LEADERS
+          CREATIVE DIRECTORS
         </h2>
       </div>
 
@@ -22,7 +22,7 @@ export const PastorsSection: React.FC = () => {
         <div className="home-ld-pastor_media pastors-reveal">
           <img
             src="/images/pastors-portrait.jpg"
-            alt="David and Maya Alvarez"
+            alt="David and Maya Alvarez, Creative Directors"
             loading="lazy"
           />
         </div>
@@ -35,23 +35,23 @@ export const PastorsSection: React.FC = () => {
 
           <div className="home-ld-pastor_bio">
             <p>
-              David and Maya Alvarez serve as the Founding Leaders of Lumen, carrying a vision to
-              build a movement shaped by hope, generosity, and creative purpose.
+              David and Maya Alvarez are the Creative Directors and Principal Photographers behind
+              Lumen, known for their tactile analog portraiture and architectural studies of light.
             </p>
             <p>
-              With backgrounds in architectural design, community organizing, and spiritual
-              formation, they lead a vibrant multi-city collective across Austin, Toronto, London,
-              and Berlin.
+              Over the past decade, their editorial campaigns and solo exhibitions have spanned
+              Austin, Toronto, London, and Berlin—blending large-format film craft with modern
+              documentary storytelling.
             </p>
             <p>
-              Together, they champion thoughtful craft, warm hospitality, and an inviting table
-              that brings lasting joy to neighborhoods and campuses.
+              Together, they lead Lumen’s darkroom residencies, print editions, and annual visual
+              monographs.
             </p>
             {expanded && (
               <p className="home-ld-pastor_extra">
-                Their work centers on mentoring emerging leaders, cultivating neighborhood circles,
-                and partnering with local creators to serve the cultural and spiritual renewal of
-                every city they call home.
+                Their work has been featured in international photography biennials and design
+                publications, with a focus on mentoring emerging photographers and keeping tactile
+                print culture alive.
               </p>
             )}
           </div>
