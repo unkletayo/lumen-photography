@@ -1,102 +1,38 @@
 # LUMEN
 
-A multi-page website for **LUMEN**, an editorial and analog photography collective. Built with React, TypeScript, Vite, React Router, and GSAP.
+**LUMEN** is an editorial and analog photography collective dedicated to natural light, tactile printmaking, and visual storytelling.
 
-Live site: [https://lumen-photography-theta.vercel.app](https://lumen-photography-theta.vercel.app)
-
----
-
-## Stack
-
-- **React 19** + **TypeScript**
-- **Vite 6** for dev server and production bundling
-- **React Router DOM 7** for client-side routing
-- **GSAP + ScrollTrigger** for scroll-linked parallax, reveal choreography, SVG stroke-draw accents, and route transition curtains
-- **Plain CSS** with custom properties (`src/styles/tokens.css`, `src/styles/global.css`) — no CSS framework overhead
+Visit the live site: [lumen-photography-theta.vercel.app](https://lumen-photography-theta.vercel.app)
 
 ---
 
-## Pages & Routes
+## What LUMEN Is About
 
-| Route | File | What's on it |
-| :--- | :--- | :--- |
-| `/` | `src/pages/home-page.tsx` | Full-viewport hero with ember canvas, vertical rotating manifesto stage, 5-cell bento grid, keynote video showcase, creative directors split, exhibitions list + studio directory modal, collective accordion, and workshops callout. |
-| `/manifesto` | `src/pages/manifesto-page.tsx` | Full manifesto hero, 4-card photography strip, vision & mission pillars, principles band, archive bento grid, and expandable studio FAQ. |
-| `/directors` | `src/pages/directors-page.tsx` | Profiles for Creative Directors David & Maya Alvarez and collector edition / fellowship cards with copy-to-clipboard reference codes. |
-| `/exhibitions` | `src/pages/exhibitions-page.tsx` | Interactive monthly calendar with clickable exhibition/lab dates + weekly studio lab schedule. |
-| `/workshops` | `src/pages/workshops-page.tsx` | 4 curriculum tracks (`35mm`, `Portrait Lighting`, `Darkroom`, `Monograph`) and a cohort application form. |
-| `/collective` | `src/pages/collective-page.tsx` | Print Clubs, Darkroom Labs, Cohorts, Production Crews, and 6 studio discipline cards. |
+In a world of fast, disposable scrolling, LUMEN is a space for photographers and visual artists to slow down, shoot with intention, and bring work into the physical world through prints, monographs, and gallery exhibitions.
+
+With studios in **Austin, Toronto, London, and Berlin**, LUMEN brings people together around darkroom craft, candid portraiture, architectural studies, and open portfolio critiques.
 
 ---
 
-## Project Structure
+## What You'll Find on the Site
 
-```text
-├── public/
-│   └── images/                  # Static photography assets
-├── src/
-│   ├── assets/
-│   │   └── icons.tsx            # Brand logo, partner badge, arrows, scribble oval SVG
-│   ├── components/
-│   │   └── layout/
-│   │       ├── navbar.tsx       # Fixed scroll-aware header + fullscreen menu drawer
-│   │       ├── footer.tsx       # Site footer with studio address & links
-│   │       └── page-transition.tsx  # GSAP curtain wipe between routes
-│   ├── data/
-│   │   └── site-data.ts         # Navigation items, manifesto slides, exhibitions, studios, collectives
-│   ├── hooks/
-│   │   └── use-scroll-reveal.ts # Reusable GSAP ScrollTrigger reveal + scribble hook
-│   ├── pages/                   # Route-level page components + shared subpages.css
-│   ├── sections/                # Modular homepage sections (hero, manifesto, bento-grid, etc.)
-│   ├── styles/
-│   │   ├── tokens.css           # Colors, fluid type scale, spacing variables
-│   │   └── global.css           # Base reset, typography helpers, buttons, scribble SVG styles
-│   ├── app.tsx                  # Router and layout wrapper
-│   └── main.tsx                 # App entry point
-├── index.html                   # Google Fonts (Playfair Display, Manrope, Geist Mono) + favicon
-├── vercel.json                  # SPA rewrite rules for client-side routes
-└── package.json
-```
+- **Home (`/`)** — An introduction to LUMEN's visual world, featuring our rotating photography manifesto, a curated gallery grid, our latest keynote talk, upcoming studio sessions, and ways to get involved.
+- **Manifesto (`/manifesto`)** — Our core philosophy on natural light, analog grain, and honest storytelling, along with answers to common questions about studio access, film formats, and submitting work.
+- **Directors (`/directors`)** — Meet Creative Directors **David & Maya Alvarez**, learn about their portrait and architectural work, and explore limited-edition silver gelatin prints, monographs, and darkroom fellowships.
+- **Exhibitions (`/exhibitions`)** — An interactive monthly calendar of gallery openings, weekly Darkroom Open Labs, Portfolio Critiques, and Sunday Gallery Walks across all four studio cities and livestream.
+- **Workshops (`/workshops`)** — Small-group learning tracks covering *Foundations in 35mm*, *Portrait Lighting Lab*, *Darkroom & Silver Gelatin*, and *Visual Monograph Intensive*, with an application form to reserve a darkroom bench.
+- **Collective (`/collective`)** — Ways to connect with other photographers through *Print Clubs*, *Darkroom Labs*, *Seasonal Cohorts*, and *Production Crews*.
 
 ---
 
-## Design Tokens
+## For Developers
 
-Defined in `src/styles/tokens.css`:
-
-- **Yellow Accent**: `#ffc634`
-- **Black**: `#000000`
-- **White**: `#ffffff`
-- **Charcoal (light surface text)**: `#242424`
-- **Fonts**: `Playfair Display` (display serif), `Manrope` (body sans), `Geist Mono` (eyebrows & metadata)
-
----
-
-## Running Locally
-
-Requires Node.js 18+.
+If you want to run or edit this project locally (requires Node.js 18+):
 
 ```bash
-# Install dependencies
-npm install
-
-# Start local dev server (http://localhost:5173)
-npm run dev
-
-# Typecheck and build for production
-npm run build
-
-# Preview the production build locally
-npm run preview
+npm install   # Install dependencies
+npm run dev   # Start local preview at http://localhost:5173
+npm run build # Build for production
 ```
 
----
-
-## Deployment
-
-The project is configured for Vercel as a static Vite SPA. `vercel.json` rewrites all paths to `/index.html` so refreshing or linking directly to subpages like `/manifesto` or `/workshops` works without 404s.
-
-```bash
-# Deploy to production via Vercel CLI
-npx vercel --prod --yes --scope unkletayos-projects
-```
+Built with React, TypeScript, Vite, React Router, and GSAP, and hosted on Vercel (`vercel.json` handles subpage routing).
