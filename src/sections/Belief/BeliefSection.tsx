@@ -29,13 +29,13 @@ export const BeliefSection: React.FC = () => {
     <section id="belief" className="belief-v2_wrap">
       <div className="container belief-v2_container">
         <div className="belief-v2_eyebrow_wrap">
-          <span className="eyebrow eyebrow--dark">OUR ETHOS</span>
+          <span className="eyebrow eyebrow--dark">OUR MANIFESTO</span>
         </div>
 
         <div className="belief-v2_grid">
           <p className="belief-v2_side_text belief-v2_side_text--left">
-            Building a creative community shaped by hope, generosity, and purpose—bringing light to
-            cities and campuses.
+            Shaping contemporary visual culture through analog craft, editorial storytelling, and
+            fearless use of light.
           </p>
 
           <div
@@ -91,7 +91,7 @@ export const BeliefSection: React.FC = () => {
           </div>
 
           <p className="belief-v2_side_text belief-v2_side_text--right">
-            Turning small sparks into lasting movements across every neighborhood.
+            Turning quiet observations into iconic frames across cities and galleries.
           </p>
         </div>
       </div>
