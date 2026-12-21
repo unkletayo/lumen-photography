@@ -2,15 +2,15 @@ import React, { useRef, useState } from 'react';
 import { COMMUNITY_ITEMS } from '../../data/siteData';
 import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './CommunitySection.css';
+import './CollectiveSection.css';
 
-export const CommunitySection: React.FC = () => {
+export const CollectiveSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const scribbleDrawn = useScrollReveal(sectionRef, '.community-reveal');
   const [activeId, setActiveId] = useState<string | null>('print-clubs');
 
   return (
-    <section id="community" ref={sectionRef} className="community_wrap">
+    <section id="collective" ref={sectionRef} className="community_wrap">
       <div className="community_bg_wrap" aria-hidden="true">
         <img src="/images/community-bg.jpg" alt="" className="community_bg_img" loading="lazy" />
         <div className="community_bg_scrim" />
@@ -57,7 +57,7 @@ export const CommunitySection: React.FC = () => {
             })}
           </div>
 
-          <a href="#discipleship" className="link-arrow community_learn_more">
+          <a href="#workshops" className="link-arrow community_learn_more">
             LEARN MORE <ArrowUpRight />
           </a>
         </div>
