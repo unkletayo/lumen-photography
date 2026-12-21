@@ -1,0 +1,55 @@
+import React from 'react';
+import { NAV_ITEMS, SOCIAL_LINKS } from '../../data/siteData';
+import { BrandLogo, PartnerBadge } from '../../assets/Icons';
+import './Footer.css';
+
+export const Footer: React.FC = () => {
+  return (
+    <footer className="footer_wrap">
+      <div className="container footer_container">
+        <div className="footer_top">
+          <div className="footer_brand_col">
+            <a href="#hero">
+              <BrandLogo />
+            </a>
+          </div>
+
+          <div className="footer_partner_col">
+            <span className="footer_partner_label">In Partnership with:</span>
+            <PartnerBadge />
+          </div>
+
+          <nav className="footer_nav_col" aria-label="Footer navigation">
+            {NAV_ITEMS.map((item) => (
+              <a key={item.label} href={item.href} className="eyebrow footer_link">
+                {item.label}
+              </a>
+            ))}
+          </nav>
+        </div>
+
+        <div className="footer_socials">
+          {SOCIAL_LINKS.map((s) => (
+            <a
+              key={s.label}
+              href={s.href}
+              target="_blank"
+              rel="noreferrer"
+              className="eyebrow footer_link"
+            >
+              {s.label}
+            </a>
+          ))}
+        </div>
+
+        <div className="footer_legal">
+          <span className="eyebrow">LUMEN COLLECTIVE INC.</span>
+          <span className="eyebrow">REGISTRATION NO. 4820194</span>
+          <span className="eyebrow">
+            412 EAST 5TH STREET, SUITE 200, AUSTIN, TX 78701
+          </span>
+        </div>
+      </div>
+    </footer>
+  );
+};
