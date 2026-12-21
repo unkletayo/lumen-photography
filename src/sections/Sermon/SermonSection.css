@@ -1,0 +1,144 @@
+.home-sermon_wrap {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  padding: var(--section-py) 0;
+}
+
+.home-sermon_container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.home-sermon_header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.home-sermon_title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.home-sermon_line2 {
+  padding-left: clamp(2rem, 12vw, 12rem);
+}
+
+.home-sermon_grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.home-sermon_meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-top: 1rem;
+}
+
+.home-sermon_copy {
+  font-size: var(--text-body);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+}
+
+.home-sermon_links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.home-sermon_thumb_wrap {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 2px;
+  background-color: #111;
+}
+
+.home-sermon_thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.home-sermon_thumb_wrap:hover .home-sermon_thumb {
+  transform: scale(1.03);
+}
+
+.home-sermon_play_btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.home-sermon_thumb_wrap:hover .home-sermon_play_btn {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.home-sermon_play_pulse {
+  position: absolute;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 198, 52, 0.45);
+  animation: pulseRing 2.4s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .home-sermon_grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .home-sermon_header {
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-sermon_title {
+    align-items: center;
+  }
+
+  .home-sermon_line2 {
+    padding-left: 0;
+  }
+
+  .home-sermon_meta {
+    align-items: center;
+    text-align: center;
+    padding-top: 0;
+  }
+
+  .home-sermon_links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+}
