@@ -124,14 +124,14 @@ export const Hero: React.FC = () => {
             className="btn btn--yellow"
             onClick={() => scrollTo('#belief')}
           >
-            OUR STORY
+            MANIFESTO
           </button>
           <button
             type="button"
             className="btn btn--outline-yellow"
             onClick={() => scrollTo('#pastors')}
           >
-            PARTNER
+            DIRECTORS
           </button>
         </div>
 
@@ -143,7 +143,7 @@ export const Hero: React.FC = () => {
             scrollTo('#events');
           }}
         >
-          CLAIM YOUR PASS
+          BOOK A SESSION
         </a>
       </div>
     </section>
