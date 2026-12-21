@@ -122,25 +122,25 @@ export const Hero: React.FC = () => {
           <button
             type="button"
             className="btn btn--yellow"
-            onClick={() => scrollTo('#belief')}
+            onClick={() => scrollTo('#manifesto')}
           >
             MANIFESTO
           </button>
           <button
             type="button"
             className="btn btn--outline-yellow"
-            onClick={() => scrollTo('#pastors')}
+            onClick={() => scrollTo('#directors')}
           >
             DIRECTORS
           </button>
         </div>
 
         <a
-          href="#events"
+          href="#exhibitions"
           className="btn btn--yellow home-herov2_torch_btn hero-stagger"
           onClick={(e) => {
             e.preventDefault();
-            scrollTo('#events');
+            scrollTo('#exhibitions');
           }}
         >
           BOOK A SESSION
