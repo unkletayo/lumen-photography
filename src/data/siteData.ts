@@ -35,11 +35,11 @@ export interface NavItem {
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'HOME', href: '#hero', previewImg: '/images/hero-bg.jpg' },
-  { label: 'OUR STORY', href: '#belief', previewImg: '/images/bento-1.jpg' },
-  { label: 'PARTNER', href: '#pastors', previewImg: '/images/pastors-portrait.jpg' },
-  { label: 'GATHERINGS', href: '#events', previewImg: '/images/bento-4.jpg' },
-  { label: 'MENTORSHIP', href: '#discipleship', previewImg: '/images/discipleship.jpg' },
-  { label: 'COLLECTIVES', href: '#community', previewImg: '/images/community-accent.jpg' },
+  { label: 'MANIFESTO', href: '#belief', previewImg: '/images/bento-1.jpg' },
+  { label: 'DIRECTORS', href: '#pastors', previewImg: '/images/pastors-portrait.jpg' },
+  { label: 'EXHIBITIONS', href: '#events', previewImg: '/images/bento-4.jpg' },
+  { label: 'WORKSHOPS', href: '#discipleship', previewImg: '/images/discipleship.jpg' },
+  { label: 'COLLECTIVE', href: '#community', previewImg: '/images/community-accent.jpg' },
 ];
 
 export const SOCIAL_LINKS = [
@@ -50,36 +50,36 @@ export const SOCIAL_LINKS = [
 ];
 
 export const BELIEF_SLIDES: BeliefSlide[] = [
-  { id: 1, before: 'WE ARE ', highlight: 'RADIANT', after: ' IN EVERY CITY' },
-  { id: 2, before: 'WE MOVE WITH ', highlight: 'COURAGE', after: '' },
-  { id: 3, before: 'WE BRING ', highlight: 'REAL JOY', after: ' TO OUR STREETS' },
-  { id: 4, before: 'WE ARE ', highlight: 'ANCHORED', after: ' IN TRUTH' },
-  { id: 5, before: 'WE LOVE TO ', highlight: 'CREATE', after: '' },
-  { id: 6, before: 'WE ARE A ', highlight: 'PRAYING', after: ' PEOPLE' },
+  { id: 1, before: 'WE CHASE ', highlight: 'NATURAL LIGHT', after: ' IN EVERY FRAME' },
+  { id: 2, before: 'WE SHOOT WITH ', highlight: 'INTENTION', after: '' },
+  { id: 3, before: 'WE BRING ', highlight: 'RAW HONESTY', after: ' TO EVERY PORTRAIT' },
+  { id: 4, before: 'WE ARE ', highlight: 'OBSESSED', after: ' WITH GRAIN' },
+  { id: 5, before: 'WE LOVE TO ', highlight: 'DEVELOP', after: '' },
+  { id: 6, before: 'WE ARE A ', highlight: 'CURIOUS', after: ' STUDIO' },
   { id: 7, before: '', highlight: 'CRAFT', after: ' IS A NON-NEGOTIABLE' },
-  { id: 8, before: 'WE STAY ', highlight: 'STEADFAST', after: '' },
-  { id: 9, before: '', highlight: 'DESIGN', after: ' IS OUR LANGUAGE AND WE SPEAK IT BOLDLY' },
-  { id: 10, before: 'WE LOVE ', highlight: 'PEOPLE', after: ' AND BUILD AN INVITING TABLE' },
+  { id: 8, before: 'WE STAY ', highlight: 'ANALOG', after: '' },
+  { id: 9, before: '', highlight: 'COMPOSITION', after: ' IS OUR LANGUAGE AND WE SPEAK IT BOLDLY' },
+  { id: 10, before: 'WE FRAME ', highlight: 'STORIES', after: ' THAT OUTLIVE THE MOMENT' },
 ];
 
 export const EVENTS: EventItem[] = [
   {
-    id: 'midweek-prayer',
-    title: 'MIDWEEK PRAYER & SOUND',
+    id: 'darkroom-open-lab',
+    title: 'DARKROOM OPEN LAB',
     schedule: 'EVERY TUESDAY / 7:00PM',
     onlineUrl: 'https://youtube.com',
     hasVenues: true,
   },
   {
-    id: 'campus-collective',
-    title: 'CAMPUS COLLECTIVE',
+    id: 'portfolio-critique',
+    title: 'PORTFOLIO CRITIQUE',
     schedule: 'EVERY WEDNESDAY / 6:30PM',
     hasVenues: true,
   },
   {
-    id: 'sunday-gathering',
-    title: 'SUNDAY GATHERING',
-    schedule: 'EVERY SUNDAY / 10:30AM',
+    id: 'gallery-walk-talk',
+    title: 'GALLERY WALK & TALK',
+    schedule: 'EVERY SUNDAY / 11:00AM',
     onlineUrl: 'https://youtube.com',
     hasVenues: true,
   },
@@ -88,60 +88,64 @@ export const EVENTS: EventItem[] = [
 export const VENUES: VenueLocation[] = [
   {
     city: 'AUSTIN — EASTSIDE',
-    name: 'LUMEN FOUNDRY',
+    name: 'LUMEN DARKROOM & GALLERY',
     address: '412 East 5th Street, Suite 200, Austin, TX 78701',
-    times: 'Sundays 10:30 AM • Tuesdays 7:00 PM',
+    times: 'Sundays 11:00 AM • Tuesdays 7:00 PM',
     region: 'North America',
   },
   {
     city: 'TORONTO — QUEEN WEST',
-    name: 'LUMEN TORONTO',
+    name: 'LUMEN STUDIO TORONTO',
     address: '890 Queen Street West, Studio Hall, Toronto, ON',
-    times: 'Sundays 10:30 AM EST',
+    times: 'Sundays 11:00 AM EST',
     region: 'North America',
   },
   {
     city: 'LONDON — SHOREDITCH',
-    name: 'LUMEN LONDON',
+    name: 'LUMEN PRINT HOUSE',
     address: '48 Redchurch Street, Shoreditch, London E2 7DP',
     times: 'Sundays 11:00 AM GMT • Tuesdays 7:00 PM GMT',
     region: 'Europe',
   },
   {
     city: 'BERLIN — MITTE',
-    name: 'LUMEN BERLIN',
+    name: 'LUMEN PROJEKTRAUM',
     address: 'Torstraße 112, 10119 Berlin, Germany',
     times: 'Sundays 11:00 AM CET',
     region: 'Europe',
   },
   {
     city: 'LIVESTREAM',
-    name: 'GLOBAL DIGITAL HOUSE',
-    address: 'YouTube Live & Spatial Audio Stream Worldwide',
-    times: 'Sundays 10:30 AM CST • Tuesdays 7:00 PM CST',
+    name: 'LUMEN DIGITAL ARCHIVE',
+    address: '4K Lecture Stream & Behind-the-Lens Breakdowns',
+    times: 'Sundays 11:00 AM CST • Tuesdays 7:00 PM CST',
     region: 'Online',
   },
 ];
 
 export const COMMUNITY_ITEMS: CommunityItem[] = [
   {
-    id: 'circles',
-    title: 'CIRCLES',
-    description: 'Neighborhood micro-communities where conversation, hospitality, and real life intersect every week.',
+    id: 'print-clubs',
+    title: 'PRINT CLUBS',
+    description:
+      'Neighborhood print-swap circles where photographers share contact sheets, critique work, and trade silver-gelatin prints.',
   },
   {
-    id: 'creative-labs',
-    title: 'CREATIVE LABS',
-    description: 'Connect around shared craft—from film, sound design, and architecture to writing and visual arts.',
+    id: 'darkroom-labs',
+    title: 'DARKROOM LABS',
+    description:
+      'Hands-on analog processing, medium-format scanning, studio lighting setups, and color-grading sessions.',
   },
   {
     id: 'cohorts',
     title: 'COHORTS',
-    description: 'Seasonal spaces tailored to your rhythm of life—founders, students, creatives, and young families.',
+    description:
+      'Focused seasonal groups for documentary, editorial portrait, architectural, and street photographers.',
   },
   {
-    id: 'serve-teams',
-    title: 'SERVE TEAMS',
-    description: 'Step in with your gifts across stage production, hospitality, sound, photography, and city care.',
+    id: 'production-crews',
+    title: 'PRODUCTION CREWS',
+    description:
+      'Collaborate on editorial shoots, gallery curation, zine publishing, and exhibition lighting.',
   },
 ];
