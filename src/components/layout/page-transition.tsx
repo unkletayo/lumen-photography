@@ -12,17 +12,13 @@ export const PageTransition: React.FC<PageTransitionProps> = ({ children }) => {
   const [displayLocation, setDisplayLocation] = useState(location);
   const curtainRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
-  const isFirstMount = useRef(true);
+  const prevPathRef = useRef(location.pathname);
 
   useEffect(() => {
-    if (isFirstMount.current) {
-      isFirstMount.current = false;
+    if (location.pathname === prevPathRef.current) {
       return;
     }
-
-    if (location.pathname === displayLocation.pathname) {
-      return;
-    }
+    prevPathRef.current = location.pathname;
 
     const curtain = curtainRef.current;
     const content = contentRef.current;
@@ -31,41 +27,39 @@ export const PageTransition: React.FC<PageTransitionProps> = ({ children }) => {
       return;
     }
 
+    gsap.killTweensOf([curtain, content]);
+
     const tl = gsap.timeline();
 
     tl.set(curtain, { yPercent: 100, visibility: 'visible' })
       .to(curtain, {
         yPercent: 0,
-        duration: 0.38,
+        duration: 0.34,
         ease: 'power3.inOut',
       })
       .add(() => {
         window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
         setDisplayLocation(location);
       })
-      .fromTo(
-        content,
-        { opacity: 0, y: 24 },
-        { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' },
-        '+=0.05'
-      )
       .to(
         curtain,
         {
           yPercent: -100,
-          duration: 0.45,
+          duration: 0.44,
           ease: 'power3.inOut',
           onComplete: () => {
             gsap.set(curtain, { visibility: 'hidden' });
           },
         },
-        '-=0.48'
+        '+=0.06'
+      )
+      .fromTo(
+        content,
+        { opacity: 0, y: 20 },
+        { opacity: 1, y: 0, duration: 0.48, ease: 'power3.out', clearProps: 'transform,opacity' },
+        '-=0.38'
       );
-
-    return () => {
-      tl.kill();
-    };
-  }, [location, displayLocation]);
+  }, [location]);
 
   return (
     <>
