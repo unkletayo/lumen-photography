@@ -1,14 +1,14 @@
 import React, { useRef } from 'react';
 import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './SermonSection.css';
+import './KeynoteSection.css';
 
-export const SermonSection: React.FC = () => {
+export const KeynoteSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const scribbleDrawn = useScrollReveal(sectionRef, '.sermon-reveal');
 
   return (
-    <section id="sermon" ref={sectionRef} className="home-sermon_wrap">
+    <section id="keynote" ref={sectionRef} className="home-sermon_wrap">
       <div className="container home-sermon_container">
         <div className="home-sermon_header sermon-reveal">
           <span className="eyebrow eyebrow--yellow">MASTERCLASS</span>
@@ -57,7 +57,7 @@ export const SermonSection: React.FC = () => {
             aria-label="Watch latest keynote on YouTube"
           >
             <img
-              src="/images/sermon-thumb.jpg"
+              src="/images/keynote-thumb.jpg"
               alt="Latest photography keynote thumbnail"
               className="home-sermon_thumb"
               loading="lazy"
