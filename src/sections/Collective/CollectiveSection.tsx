@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { COMMUNITY_ITEMS } from '../../data/siteData';
 import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
@@ -57,9 +58,9 @@ export const CollectiveSection: React.FC = () => {
             })}
           </div>
 
-          <a href="#workshops" className="link-arrow community_learn_more">
+          <Link to="/collective" className="link-arrow community_learn_more">
             LEARN MORE <ArrowUpRight />
-          </a>
+          </Link>
         </div>
       </div>
 
