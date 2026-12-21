@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { NAV_ITEMS, SOCIAL_LINKS } from '../../data/siteData';
 import { BrandLogo } from '../../assets/Icons';
 import './Navbar.css';
@@ -10,6 +11,14 @@ interface NavbarProps {
 export const Navbar: React.FC<NavbarProps> = ({ scrolled }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activePreview, setActivePreview] = useState(NAV_ITEMS[0].previewImg);
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const isSubpage = location.pathname !== '/';
+
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [location.pathname]);
 
   useEffect(() => {
     document.body.style.overflow = menuOpen ? 'hidden' : '';
@@ -18,28 +27,18 @@ export const Navbar: React.FC<NavbarProps> = ({ scrolled }) => {
     };
   }, [menuOpen]);
 
-  const handleLinkClick = (href: string) => {
+  const handleNav = (href: string) => {
     setMenuOpen(false);
-    const target = document.querySelector(href);
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth' });
-    }
+    navigate(href);
   };
 
   return (
     <>
-      <header className={`nav_wrap ${scrolled || menuOpen ? 'is-solid' : ''}`}>
+      <header className={`nav_wrap ${scrolled || menuOpen || isSubpage ? 'is-solid' : ''}`}>
         <div className="container nav_inner">
-          <a
-            href="#hero"
-            className="nav_brand"
-            onClick={(e) => {
-              e.preventDefault();
-              handleLinkClick('#hero');
-            }}
-          >
+          <Link to="/" className="nav_brand" onClick={() => setMenuOpen(false)}>
             <BrandLogo />
-          </a>
+          </Link>
 
           <button
             type="button"
@@ -61,19 +60,19 @@ export const Navbar: React.FC<NavbarProps> = ({ scrolled }) => {
         <div className="container nav_menu_grid">
           <nav className="nav_menu_links" aria-label="Primary Navigation">
             {NAV_ITEMS.map((item, idx) => (
-              <a
+              <Link
                 key={item.label}
-                href={item.href}
+                to={item.href}
                 className="nav_menu_link"
-                style={{ transitionDelay: menuOpen ? `${idx * 45}ms` : '0ms' }}
-                onMouseEnter={() => setActivePreview(item.previewImg)}
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleLinkClick(item.href);
+                style={{
+                  transitionDelay: menuOpen ? `${idx * 45}ms` : '0ms',
+                  color: location.pathname === item.href ? 'var(--color-yellow)' : undefined,
                 }}
+                onMouseEnter={() => setActivePreview(item.previewImg)}
+                onClick={() => setMenuOpen(false)}
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
           </nav>
 
@@ -91,16 +90,13 @@ export const Navbar: React.FC<NavbarProps> = ({ scrolled }) => {
               ))}
             </div>
 
-            <a
-              href="#exhibitions"
+            <button
+              type="button"
               className="btn btn--yellow nav_join_btn"
-              onClick={(e) => {
-                e.preventDefault();
-                handleLinkClick('#exhibitions');
-              }}
+              onClick={() => handleNav('/workshops')}
             >
-              JOIN US
-            </a>
+              JOIN A WORKSHOP
+            </button>
 
             <div className="nav_socials">
               {SOCIAL_LINKS.map((s) => (
