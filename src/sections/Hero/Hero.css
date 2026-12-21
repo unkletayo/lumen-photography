@@ -1,0 +1,81 @@
+.home-herov2_wrap {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 620px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background-color: var(--color-black);
+}
+
+.home-herov2_media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  will-change: transform;
+}
+
+.home-herov2_bg {
+  width: 106%;
+  height: 106%;
+  margin-left: -3%;
+  margin-top: -3%;
+  object-fit: cover;
+  animation: kenBurns 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.home-herov2_canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.home-herov2_scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.35) 0%,
+    rgba(0, 0, 0, 0.45) 55%,
+    rgba(0, 0, 0, 0.65) 100%
+  );
+  z-index: 2;
+}
+
+.home-herov2_actions_wrap {
+  position: relative;
+  z-index: 3;
+  width: 224px;
+  padding-bottom: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.home-herov2_actions_row {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+.home-herov2_actions_row .btn {
+  flex: 1;
+  padding-inline: 0.75rem;
+}
+
+.home-herov2_torch_btn {
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .home-herov2_actions_wrap {
+    padding-bottom: 64px;
+  }
+}
