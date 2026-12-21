@@ -11,27 +11,27 @@ export const DiscipleshipSection: React.FC = () => {
     <section id="discipleship" ref={sectionRef} className="home-disciple_wrap">
       <div className="container home-disciple_layoutv2">
         <div className="home-disciple_content disciple-reveal">
-          <span className="eyebrow eyebrow--yellow">FORMATION</span>
+          <span className="eyebrow eyebrow--yellow">EDUCATION</span>
           <h2 className="heading-display home-disciple_heading">
             <span className="scribble-word">
-              MENTORSHIP
+              WORKSHOPS
               <ScribbleOval color="#FFC634" active={scribbleDrawn} />
             </span>
           </h2>
           <p className="home-disciple_copy">
-            Growth was never meant to happen in isolation. Through guided cohorts, shared tables,
-            and intentional mentorship, we help you build a resilient inner life and step boldly
-            into your calling.
+            Great photography isn’t learned in isolation. Through hands-on darkroom intensives,
+            portfolio reviews, and 1-on-1 mentorship, we help visual storytellers refine their eye
+            and build enduring bodies of work.
           </p>
           <a href="#events" className="link-arrow home-disciple_link">
-            READ MORE <ArrowUpRight />
+            EXPLORE LABS <ArrowUpRight />
           </a>
         </div>
 
         <div className="home-disciple_media disciple-reveal">
           <img
             src="/images/discipleship.jpg"
-            alt="Open journal and study book on sunlit table"
+            alt="Medium-format film camera, contact sheets, and loupe on sunlit travertine table"
             loading="lazy"
           />
         </div>
