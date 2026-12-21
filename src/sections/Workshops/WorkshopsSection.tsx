@@ -1,4 +1,5 @@
 import React, { useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import './WorkshopsSection.css';
@@ -23,9 +24,9 @@ export const WorkshopsSection: React.FC = () => {
             portfolio reviews, and 1-on-1 mentorship, we help visual storytellers refine their eye
             and build enduring bodies of work.
           </p>
-          <a href="#exhibitions" className="link-arrow home-disciple_link">
+          <Link to="/workshops" className="link-arrow home-disciple_link">
             EXPLORE LABS <ArrowUpRight />
-          </a>
+          </Link>
         </div>
 
         <div className="home-disciple_media disciple-reveal">
