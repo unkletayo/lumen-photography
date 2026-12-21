@@ -1,0 +1,76 @@
+import React, { useRef, useState } from 'react';
+import { COMMUNITY_ITEMS } from '../../data/siteData';
+import { ArrowUpRight, ScribbleOval } from '../../assets/Icons';
+import { useScrollReveal } from '../../hooks/useScrollReveal';
+import './CommunitySection.css';
+
+export const CommunitySection: React.FC = () => {
+  const sectionRef = useRef<HTMLElement>(null);
+  const scribbleDrawn = useScrollReveal(sectionRef, '.community-reveal');
+  const [activeId, setActiveId] = useState<string | null>('circles');
+
+  return (
+    <section id="community" ref={sectionRef} className="community_wrap">
+      <div className="community_bg_wrap" aria-hidden="true">
+        <img src="/images/community-bg.jpg" alt="" className="community_bg_img" loading="lazy" />
+        <div className="community_bg_scrim" />
+      </div>
+
+      <div className="container community_grid">
+        <div className="community_left community-reveal">
+          <span className="eyebrow eyebrow--yellow">COMMUNITY</span>
+          <h2 className="heading-display community_heading">
+            BELONGING IS A{' '}
+            <span className="scribble-word">
+              CORE
+              <ScribbleOval color="#FFC634" active={scribbleDrawn} />
+            </span>{' '}
+            PART OF LIFE AT LUMEN
+          </h2>
+        </div>
+
+        <div className="community_right community-reveal">
+          <div className="community_list">
+            {COMMUNITY_ITEMS.map((item) => {
+              const isOpen = activeId === item.id;
+              return (
+                <div
+                  key={item.id}
+                  className={`community_item ${isOpen ? 'is-active' : ''}`}
+                >
+                  <button
+                    type="button"
+                    className="community_item_btn"
+                    onClick={() => setActiveId(isOpen ? null : item.id)}
+                    aria-expanded={isOpen}
+                  >
+                    <span>{item.title}</span>
+                    <span className="community_item_indicator" aria-hidden="true">
+                      {isOpen ? '—' : '+'}
+                    </span>
+                  </button>
+                  <div className="community_item_desc_wrap">
+                    <p className="community_item_desc">{item.description}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          <a href="#discipleship" className="link-arrow community_learn_more">
+            LEARN MORE <ArrowUpRight />
+          </a>
+        </div>
+      </div>
+
+      <div className="community_img_right_wrap" aria-hidden="true">
+        <img
+          src="/images/community-accent.jpg"
+          alt="Friends in community"
+          className="community_img"
+          loading="lazy"
+        />
+      </div>
+    </section>
+  );
+};
