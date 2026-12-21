@@ -7,7 +7,7 @@ import './CommunitySection.css';
 export const CommunitySection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const scribbleDrawn = useScrollReveal(sectionRef, '.community-reveal');
-  const [activeId, setActiveId] = useState<string | null>('circles');
+  const [activeId, setActiveId] = useState<string | null>('print-clubs');
 
   return (
     <section id="community" ref={sectionRef} className="community_wrap">
@@ -18,9 +18,9 @@ export const CommunitySection: React.FC = () => {
 
       <div className="container community_grid">
         <div className="community_left community-reveal">
-          <span className="eyebrow eyebrow--yellow">COMMUNITY</span>
+          <span className="eyebrow eyebrow--yellow">COLLECTIVE</span>
           <h2 className="heading-display community_heading">
-            BELONGING IS A{' '}
+            COLLABORATION IS A{' '}
             <span className="scribble-word">
               CORE
               <ScribbleOval color="#FFC634" active={scribbleDrawn} />
