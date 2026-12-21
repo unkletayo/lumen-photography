@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { NAV_ITEMS, SOCIAL_LINKS } from '../../data/siteData';
 import { BrandLogo, PartnerBadge } from '../../assets/Icons';
 import './Footer.css';
@@ -9,9 +10,9 @@ export const Footer: React.FC = () => {
       <div className="container footer_container">
         <div className="footer_top">
           <div className="footer_brand_col">
-            <a href="#hero">
+            <Link to="/">
               <BrandLogo />
-            </a>
+            </Link>
           </div>
 
           <div className="footer_partner_col">
@@ -21,9 +22,9 @@ export const Footer: React.FC = () => {
 
           <nav className="footer_nav_col" aria-label="Footer navigation">
             {NAV_ITEMS.map((item) => (
-              <a key={item.label} href={item.href} className="eyebrow footer_link">
+              <Link key={item.label} to={item.href} className="eyebrow footer_link">
                 {item.label}
-              </a>
+              </Link>
             ))}
           </nav>
         </div>
