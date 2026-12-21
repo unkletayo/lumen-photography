@@ -35,11 +35,11 @@ export interface NavItem {
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'HOME', href: '#hero', previewImg: '/images/hero-bg.jpg' },
-  { label: 'MANIFESTO', href: '#belief', previewImg: '/images/bento-1.jpg' },
-  { label: 'DIRECTORS', href: '#pastors', previewImg: '/images/pastors-portrait.jpg' },
-  { label: 'EXHIBITIONS', href: '#events', previewImg: '/images/bento-4.jpg' },
-  { label: 'WORKSHOPS', href: '#discipleship', previewImg: '/images/discipleship.jpg' },
-  { label: 'COLLECTIVE', href: '#community', previewImg: '/images/community-accent.jpg' },
+  { label: 'MANIFESTO', href: '#manifesto', previewImg: '/images/bento-1.jpg' },
+  { label: 'DIRECTORS', href: '#directors', previewImg: '/images/directors-portrait.jpg' },
+  { label: 'EXHIBITIONS', href: '#exhibitions', previewImg: '/images/bento-4.jpg' },
+  { label: 'WORKSHOPS', href: '#workshops', previewImg: '/images/workshops.jpg' },
+  { label: 'COLLECTIVE', href: '#collective', previewImg: '/images/community-accent.jpg' },
 ];
 
 export const SOCIAL_LINKS = [
