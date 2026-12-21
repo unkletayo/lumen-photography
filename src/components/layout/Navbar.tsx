@@ -92,11 +92,11 @@ export const Navbar: React.FC<NavbarProps> = ({ scrolled }) => {
             </div>
 
             <a
-              href="#events"
+              href="#exhibitions"
               className="btn btn--yellow nav_join_btn"
               onClick={(e) => {
                 e.preventDefault();
-                handleLinkClick('#events');
+                handleLinkClick('#exhibitions');
               }}
             >
               JOIN US
