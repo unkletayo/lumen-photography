@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { useNavigate } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Hero.css';
@@ -19,6 +20,7 @@ export const Hero: React.FC = () => {
   const heroRef = useRef<HTMLElement>(null);
   const bgRef = useRef<HTMLImageElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const navigate = useNavigate();
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -99,18 +101,13 @@ export const Hero: React.FC = () => {
     };
   }, []);
 
-  const scrollTo = (selector: string) => {
-    const el = document.querySelector(selector);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
     <section id="hero" ref={heroRef} className="home-herov2_wrap">
       <div className="home-herov2_media">
         <img
           ref={bgRef}
           src="/images/hero-bg.jpg"
-          alt="Lumen gathering in warm golden light"
+          alt="Lumen photography exhibition in warm golden light"
           className="home-herov2_bg"
         />
         <canvas ref={canvasRef} className="home-herov2_canvas" aria-hidden="true" />
@@ -122,29 +119,26 @@ export const Hero: React.FC = () => {
           <button
             type="button"
             className="btn btn--yellow"
-            onClick={() => scrollTo('#manifesto')}
+            onClick={() => navigate('/manifesto')}
           >
             MANIFESTO
           </button>
           <button
             type="button"
             className="btn btn--outline-yellow"
-            onClick={() => scrollTo('#directors')}
+            onClick={() => navigate('/directors')}
           >
             DIRECTORS
           </button>
         </div>
 
-        <a
-          href="#exhibitions"
+        <button
+          type="button"
           className="btn btn--yellow home-herov2_torch_btn hero-stagger"
-          onClick={(e) => {
-            e.preventDefault();
-            scrollTo('#exhibitions');
-          }}
+          onClick={() => navigate('/exhibitions')}
         >
           BOOK A SESSION
-        </a>
+        </button>
       </div>
     </section>
   );
