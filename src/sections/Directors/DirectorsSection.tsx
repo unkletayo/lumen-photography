@@ -1,15 +1,15 @@
 import React, { useRef, useState } from 'react';
 import { ArrowUpRight } from '../../assets/Icons';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
-import './PastorsSection.css';
+import './DirectorsSection.css';
 
-export const PastorsSection: React.FC = () => {
+export const DirectorsSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const [expanded, setExpanded] = useState(false);
   useScrollReveal(sectionRef, '.pastors-reveal');
 
   return (
-    <section id="pastors" ref={sectionRef} className="home-ld-pastor_wrap">
+    <section id="directors" ref={sectionRef} className="home-ld-pastor_wrap">
       <div className="container">
         <h2 className="heading-display home-ld-pastor_heading pastors-reveal">
           MEET OUR
@@ -21,7 +21,7 @@ export const PastorsSection: React.FC = () => {
       <div className="home-ld-pastor_split">
         <div className="home-ld-pastor_media pastors-reveal">
           <img
-            src="/images/pastors-portrait.jpg"
+            src="/images/directors-portrait.jpg"
             alt="David and Maya Alvarez, Creative Directors"
             loading="lazy"
           />
