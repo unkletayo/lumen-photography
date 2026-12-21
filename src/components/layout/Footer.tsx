@@ -15,7 +15,7 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="footer_partner_col">
-            <span className="footer_partner_label">In Partnership with:</span>
+            <span className="footer_partner_label">Print Partner:</span>
             <PartnerBadge />
           </div>
 
@@ -43,8 +43,8 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="footer_legal">
-          <span className="eyebrow">LUMEN COLLECTIVE INC.</span>
-          <span className="eyebrow">REGISTRATION NO. 4820194</span>
+          <span className="eyebrow">LUMEN PHOTOGRAPHY COLLECTIVE INC.</span>
+          <span className="eyebrow">STUDIO REG. 4820194</span>
           <span className="eyebrow">
             412 EAST 5TH STREET, SUITE 200, AUSTIN, TX 78701
           </span>
