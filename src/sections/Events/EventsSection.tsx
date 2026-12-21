@@ -22,12 +22,12 @@ export const EventsSection: React.FC = () => {
     <section id="events" ref={sectionRef} className="events_wrap">
       <div className="container">
         <div className="events_header">
-          <span className="eyebrow eyebrow--dark">GATHERINGS</span>
+          <span className="eyebrow eyebrow--dark">EXHIBITIONS</span>
           <h2 className="heading-display events_heading">
             UPCOMING
             <br />
             <span className="scribble-word">
-              GATHERINGS
+              EXHIBITIONS
               <ScribbleOval color="#FFFFFF" active={scribbleDrawn} />
             </span>
           </h2>
@@ -46,12 +46,12 @@ export const EventsSection: React.FC = () => {
                     rel="noreferrer"
                     className="link-arrow"
                   >
-                    JOIN STREAM <ArrowUpRight />
+                    WATCH STREAM <ArrowUpRight />
                   </a>
                 )}
                 {ev.hasVenues && (
                   <button type="button" className="link-arrow" onClick={openModal}>
-                    VIEW VENUES <ArrowUpRight />
+                    VIEW STUDIOS <ArrowUpRight />
                   </button>
                 )}
               </div>
@@ -70,14 +70,14 @@ export const EventsSection: React.FC = () => {
         <div className="modal_inner">
           <div className="modal_top">
             <div>
-              <span className="eyebrow eyebrow--yellow">VENUE DIRECTORY</span>
-              <h3 className="heading-h3 modal_title">GATHER WITH US</h3>
+              <span className="eyebrow eyebrow--yellow">STUDIO DIRECTORY</span>
+              <h3 className="heading-h3 modal_title">VISIT OUR STUDIOS</h3>
             </div>
             <button
               type="button"
               className="modal_close"
               onClick={closeModal}
-              aria-label="Close venue directory"
+              aria-label="Close studio directory"
             >
               CLOSE ✕
             </button>
