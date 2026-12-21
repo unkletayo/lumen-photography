@@ -11,12 +11,12 @@ export const SermonSection: React.FC = () => {
     <section id="sermon" ref={sectionRef} className="home-sermon_wrap">
       <div className="container home-sermon_container">
         <div className="home-sermon_header sermon-reveal">
-          <span className="eyebrow eyebrow--yellow">TEACHING</span>
+          <span className="eyebrow eyebrow--yellow">MASTERCLASS</span>
           <h2 className="heading-display home-sermon_title">
             <span className="home-sermon_line1">WATCH LATEST</span>
             <span className="home-sermon_line2">
               <span className="scribble-word">
-                SESSION
+                KEYNOTE
                 <ScribbleOval color="#FFC634" active={scribbleDrawn} />
               </span>
             </span>
@@ -26,8 +26,8 @@ export const SermonSection: React.FC = () => {
         <div className="home-sermon_grid">
           <div className="home-sermon_meta sermon-reveal">
             <p className="home-sermon_copy">
-              Exploring timeless wisdom for modern life—practical conversations on faith,
-              creativity, and purpose.
+              Behind the lens with working directors of photography—unfiltered breakdowns on
+              lighting, pacing, and visual voice.
             </p>
             <div className="home-sermon_links">
               <a
@@ -54,11 +54,11 @@ export const SermonSection: React.FC = () => {
             target="_blank"
             rel="noreferrer"
             className="home-sermon_thumb_wrap sermon-reveal"
-            aria-label="Watch latest session on YouTube"
+            aria-label="Watch latest keynote on YouTube"
           >
             <img
               src="/images/sermon-thumb.jpg"
-              alt="Latest teaching session thumbnail"
+              alt="Latest photography keynote thumbnail"
               className="home-sermon_thumb"
               loading="lazy"
             />
