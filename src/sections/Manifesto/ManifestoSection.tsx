@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { BELIEF_SLIDES } from '../../data/siteData';
 import { ScribbleOval } from '../../assets/Icons';
-import './BeliefSection.css';
+import './ManifestoSection.css';
 
-export const BeliefSection: React.FC = () => {
+export const ManifestoSection: React.FC = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [paused, setPaused] = useState(false);
 
@@ -26,7 +26,7 @@ export const BeliefSection: React.FC = () => {
   };
 
   return (
-    <section id="belief" className="belief-v2_wrap">
+    <section id="manifesto" className="belief-v2_wrap">
       <div className="container belief-v2_container">
         <div className="belief-v2_eyebrow_wrap">
           <span className="eyebrow eyebrow--dark">OUR MANIFESTO</span>
